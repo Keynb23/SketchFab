@@ -1,0 +1,1 @@
+look up how to make it so we can move around or as we scroll, we move through the street/buildings. Nothing crazy
